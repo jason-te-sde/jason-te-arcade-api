@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: jason-te-arcade-api
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: MONGODB_URI
+        sync: false
+
+  - type: web
+    name: jason-te-arcade
+    runtime: node
+    repo: https://github.com/jason-te-sde/arcade
+    branch: main
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: node build
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: API_URL
+        value: https://jason-te-arcade-api.onrender.com
+      - key: ORIGIN
+        value: https://jason-te-arcade.onrender.com

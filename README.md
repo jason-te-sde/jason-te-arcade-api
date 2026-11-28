@@ -212,4 +212,6 @@ curl localhost:3000/api/games/<id> -H 'cookie: sid=<sessionId>'
 
 ## Render
 
-Web Service, Node, build `npm install`, start `npm start`. Environment: `MONGODB_URI` and `NODE_VERSION=24`. Atlas Network Access has to allow `0.0.0.0/0`.
+`render.yaml` sets up both services (this API and the arcade frontend): New > Blueprint, pick this repo, and enter `MONGODB_URI`.
+
+Or by hand: Web Service, Node, build `npm install`, start `npm start`. Environment: `MONGODB_URI` and `NODE_VERSION=24`. Atlas Network Access has to allow `0.0.0.0/0`.
