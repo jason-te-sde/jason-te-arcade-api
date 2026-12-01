@@ -2,6 +2,8 @@
 
 Backend for my arcade's Battleship game, built with Hono, Node and MongoDB. It handles accounts, sessions and all the game rules (ship placement, turns, hits and misses, game over).
 
+Live: https://jason-te-arcade-api.onrender.com (try `GET /api/games`). The site is https://jason-te-arcade.onrender.com.
+
 Only the SvelteKit app ([arcade](https://github.com/jason-te-sde/arcade)) calls this API. The browser never talks to it directly.
 
 ```
